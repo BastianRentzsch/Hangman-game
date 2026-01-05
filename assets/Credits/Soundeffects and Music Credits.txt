@@ -1,0 +1,29 @@
+Soundeffects and Music FROM https://pixabay.com.
+Soundeffects:
+- Game Over:
+  - 080205_Life Lost Game Over BY Freesound Community
+- Win:
+  - GoodResult BY unadamlar (Freesound)
+- Correct Guess:
+  - Correct BY Eponn (Freesound)
+- Wrong Guess:
+  - negative_beeps BY themusicalnomad (Freesound)
+
+Music:
+- Main Menu:
+  - Pixel intro_1 BY yoshiyuki_tatsuya
+- Options Menu:
+  - Ambient_Lo-Fi BY Sonic289
+- Game:
+  - Energetic BGM BY Sekuora
+  - Party Game BGM BY Sekuora
+  - Julia BY Grand_Project
+  - Flat (8-bit Gaming Music) INSTRUMENTAL BY SoundUniverseStudio
+  - 8bit short 04 _ 37sec Pixel Parade BY LoFi_Azuki_Latte
+  - 8bit short 09 _ 44sec BY LoFi_Azuki_Latte
+  - 8bit short 13 _ 36sec BY LoFi_Azuki_Latte
+  - 8bit short 15 _ 29sec BY LoFi_Azuki_Latte
+  - ほのぼの ゆったりハッピーBGM BY Akiko_Shina
+  - Byte Blast. 8 bit arcade music. Background music for video BY White_Records
+  - Video Game BY amanulqn
+  - 8-Bit Gaming Background Music BY BackgroundMusicForVideos

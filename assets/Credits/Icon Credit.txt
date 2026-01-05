@@ -1,0 +1,3 @@
+Icon FROM https://www.flaticon.com
+- Icon:
+  - Hangman Game free icon BY Freepik

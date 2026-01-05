@@ -1,0 +1,386 @@
+home - Where you live or start from.
+page - A single sheet or part of a website.
+search - To look for information.
+free - Something you don't have to pay for.
+information - Facts or knowledge about something.
+time - Measured in hours, minutes, or seconds.
+site - A location, often online.
+news - Current events reported in media.
+contact - How you reach someone.
+business - A company or trade activity.
+web - The World Wide …?
+help - Assistance or support.
+view - Something you see or watch.
+online - Connected to the internet.
+first - Before all others.
+service - Work done for others.
+click - Press a mouse button.
+price - Cost of an item.
+date - A day on the calendar.
+back - Opposite of forward.
+top - Highest point or position.
+person - A human being.
+list - A series of items.
+name - What someone or something is called.
+state - A region or condition.
+year - 12 months of time.
+day - 24 hours of time.
+email - Digital message sent online.
+health - Physical or mental well-being.
+world - The planet we live on.
+work - Activity to earn money.
+last - Final or most recent.
+product - Something made to sell.
+music - Sounds organized into melody.
+buy - To pay for something.
+data - Facts or statistics collected.
+system - Organized set of parts.
+post - To publish online or mail.
+city - Large town or urban area.
+policy - Set of rules or guidelines.
+number - Symbol representing quantity.
+copyright - Legal protection for creative work.
+support - Help or assistance.
+message - A written or spoken communication.
+software - Programs used on a computer.
+video - Moving visual media.
+right - Correct or entitlement.
+public - Open or accessible to everyone.
+book - Collection of written pages.
+school - Place of learning.
+review - A critique or evaluation.
+order - To request or organize something.
+privacy - Keeping information personal.
+item - A single object or thing.
+company - A business organization.
+group - Multiple people or things together.
+user - Someone who operates a system.
+research - Careful study to discover facts.
+university - Higher education institution.
+january - First month of the year.
+mail - Letters or packages sent.
+map - A representation of locations.
+program - A planned activity or software.
+game - Activity for fun or sport.
+management - Controlling or directing a business.
+international - Between nations.
+store - A place to buy goods.
+comment - Express an opinion.
+development - Growth or progress.
+report - Written or spoken account.
+member - Part of a group.
+detail - Small piece of information.
+line - Straight mark or row.
+term - A word or period of time.
+hotel - Place to stay temporarily.
+type - A category or kind.
+local - Nearby or regional.
+result - Outcome or consequence.
+office - Place for work or administration.
+education - Process of learning.
+national - Relating to a country.
+car - Vehicle with four wheels.
+design - Plan or style of something.
+internet - Global network of computers.
+address - Location of a place.
+community - Group of people living together.
+area - A particular space or region.
+phone - Device to call someone.
+dvd - Digital video disc.
+shipping - Transporting goods.
+reserved - Set aside for someone.
+subject - Topic or area of study.
+forum - Place for discussion.
+family - People related by blood or marriage.
+website - Online collection of pages.
+index - List or reference guide.
+woman - Adult female human.
+sign - A symbol or gesture.
+file - Document stored digitally.
+link - Connection to another page.
+technology - Tools and machines created to solve problems.
+south - Opposite of north.
+case - Container or situation.
+project - Planned task or assignment.
+version - Edition or release of something.
+section - Part of a whole.
+sport - Physical activity or game.
+house - Building for people to live in.
+security - Protection from danger or harm.
+county - Administrative region in a country.
+photo - Picture captured by camera.
+power - Strength or ability to control.
+care - Attention or help given.
+network - Connected system or people.
+computer - Electronic device for processing data.
+download - Transfer files from the internet.
+access - Ability to reach or use.
+north - Opposite of south.
+media - Channels for communication or news.
+law - Rules enforced by authorities.
+control - To manage or command.
+water - Essential liquid for life.
+history - Study of past events.
+picture - Visual representation or image.
+size - How big or small something is.
+art - Creative expression through forms.
+personal - Relating to an individual.
+guide - Someone or something that leads.
+shop - Place to buy goods.
+directory - Organized list of contacts or items.
+board - Flat piece of material or committee.
+location - Place or position of something.
+government - System that governs a country.
+child - Young human being.
+student - Person who is learning.
+shopping - Act of buying goods.
+account - Record or user profile.
+level - Degree, height, or rank.
+digital - Using electronic technology.
+profile - Summary of information about someone.
+event - Planned occurrence or activity.
+hour - 60 minutes of time.
+image - Visual representation.
+department - Division within an organization.
+title - Name of a book, job, or work.
+description - Explanation or details.
+insurance - Financial protection against loss.
+property - Something owned.
+class - Group or category of things.
+cd - Circular disc that stores data or music.
+money - Medium of exchange for goods or services.
+quality - Standard or level of excellence.
+content - Information or material contained in something.
+country - Nation with its own government.
+private - Not public; personal or restricted.
+tool - Instrument used to perform a task.
+customer - Someone who buys goods or services.
+december - Twelfth month of the year.
+movie - Motion picture or film.
+college - Higher education institution.
+value - Worth or importance of something.
+article - Written piece or item for sale.
+man - Adult male human.
+card - Small piece of stiff material or payment method.
+job - Work done to earn money.
+food - Something people eat.
+source - Origin or starting point.
+author - Writer of a book or work.
+room - Space inside a building.
+june - Sixth month of the year.
+october - Tenth month of the year.
+november - Eleventh month of the year.
+library - Place with books for reading or borrowing.
+start - To begin something.
+model - Representation or example of something.
+industry - Economic activity or business sector.
+plan - Strategy or intended course of action.
+human - Person; member of Homo sapiens.
+september - Ninth month of the year.
+july - Seventh month of the year.
+question - Sentence asking for information.
+server - Provides services or data to a network.
+friend - Someone you trust or like.
+application - Software program or formal request.
+cart - Container for shopping items.
+staff - Employees of an organization.
+feedback - Response or opinion given.
+april - Fourth month of the year.
+street - Public road in a city or town.
+topic - Subject being discussed or studied.
+standard - Accepted level or measure.
+tax - Mandatory payment to the government.
+party - Social gathering or political group.
+payment - Transfer of money for goods or services.
+equipment - Tools or machinery used for work.
+park - Outdoor recreational area.
+problem - Difficulty or challenge.
+august - Eighth month of the year.
+quote - Repetition of someone's words.
+language - System of communication using words or symbols.
+story - Narrative of events, real or fictional.
+experience - Knowledge gained from doing something.
+password - Secret code for access.
+night - Time of darkness after sunset.
+building - Structure with walls and a roof.
+seller - Person or business that sells items.
+court - Place for legal trials or sports.
+february - Second month of the year.
+audio - Sound or listening component.
+light - Visible energy that makes things seeable.
+analysis - Detailed examination of information.
+request - Act of asking for something.
+interest - Curiosity or financial charge.
+id - Identification card or number.
+garden - Outdoor area for plants.
+journal - Personal diary or academic publication.
+president - Head of a country or organization.
+radio - Device to broadcast sound.
+trade - Buying, selling, or exchanging goods.
+edition - Version or release of a publication.
+collection - Group of items gathered together.
+solution - Answer to a problem.
+window - Opening in a wall to see through.
+weather - Atmospheric conditions outside.
+environment - Surroundings or natural world.
+record - Stored information or achievement.
+calendar - Chart showing days, months, and years.
+sound - Noise that can be heard.
+resource - Material or supply available for use.
+document - Written or digital record.
+material - Substance or fabric used to make things.
+bill - Invoice or proposed law.
+adult - Fully grown person.
+lyric - Words of a song.
+bank - Financial institution or river edge.
+weight - Measure of heaviness.
+town - Small urban area.
+heart - Organ that pumps blood; symbol of love.
+treatment - Medical care or process applied.
+newsletter - Periodic publication with news.
+magazine - Periodical publication with articles and pictures.
+camera - Device to take photos or videos.
+domain - Area of knowledge or website address.
+chapter - Section of a book.
+protection - Action of keeping safe.
+loan - Money borrowed that must be repaid.
+position - Place or rank.
+license - Official permission to do something.
+lake - Large body of freshwater.
+church - Place of worship.
+hardware - Physical parts of a computer or tools.
+figure - Number or shape of a person.
+fire - Combustion that produces heat and light.
+holiday - Day of celebration or rest.
+death - End of life.
+html - Language used to create web pages.
+oil - Liquid fuel or cooking ingredient.
+kingdom - Country ruled by a monarch.
+thought - Idea or reflection in the mind.
+summary - Brief description of main points.
+employment - State of having a job.
+administration - Management or organization of something.
+corporation - Large business organization.
+mortgage - Loan to buy a property.
+tour - Trip or journey.
+menu - List of food or options.
+volume - Amount of space or sound level.
+cross - Intersection or religious symbol.
+island - Land surrounded by water.
+object - Thing that can be seen or touched.
+machine - Device with moving parts.
+statistics - Numerical data or analysis.
+client - Person who receives a service.
+investment - Money put into something to gain profit.
+christmas - Holiday celebrated on December 25.
+airport - Place for airplanes to take off and land.
+artist - Person who creates art.
+furniture - Objects used in a home like chairs or tables.
+letter - Written message sent to someone.
+summer - Warmest season of the year.
+editor - Person who prepares content for publication.
+population - Total number of people in an area.
+navigation - Process of directing or finding a way.
+valley - Low land between hills or mountains.
+publisher - Person or company that prints books or magazines.
+parent - Mother or father of a child.
+wedding - Ceremony where people get married.
+hospital - Place for medical treatment.
+ground - Surface of the earth.
+ship - Large vessel for sea travel.
+tree - Plant with trunk, branches, and leaves.
+horse - Large four-legged animal often ridden.
+mother - Female parent.
+strategy - Plan to achieve a goal.
+photography - Art of taking photos.
+vacation - Trip taken for rest or pleasure.
+century - Period of 100 years.
+mountain - Large natural elevation of the earth's surface.
+vehicle - Means of transportation, like a car or bus.
+apple - Common fruit, often red or green.
+teacher - Person who instructs students.
+song - Musical composition with lyrics or melody.
+capacity - Maximum amount something can hold.
+instrument - Tool or device for music or work.
+officer - Person holding a position of authority.
+driver - Someone who operates a vehicle.
+restaurant - Place where people eat meals.
+trip - Journey from one place to another.
+relationship - Connection between people or things.
+farm - Land used for growing crops or animals.
+campus - Grounds of a school or university.
+peace - Absence of conflict or war.
+coast - Land along the sea.
+fiction - Literature based on imagination.
+museum - Place where historical or artistic objects are displayed.
+difference - Way in which things are not the same.
+square - Shape with four equal sides.
+auction - Sale where items go to the highest bidder.
+dictionary - Book with word definitions.
+religion - System of beliefs and worship.
+surgery - Medical operation.
+generation - Group of people born around the same time.
+freedom - State of being free.
+apartment - Residential unit in a building.
+quantity - Amount or number of something.
+configuration - Arrangement of parts.
+improvement - Act of making something better.
+guitar - Stringed musical instrument.
+challenge - Difficult task or obstacle.
+election - Process of voting for a candidate.
+branch - Part of a tree or division of an organization.
+corner - Where two edges meet.
+breakfast - First meal of the day.
+column - Vertical section of text or structure.
+developer - Person who creates software or property.
+recommendation - Advice or suggestion.
+sequence - Order of things.
+inch - Small unit of length.
+weekend - End of the week, usually Saturday and Sunday.
+bridge - Structure connecting two points over water.
+baseball - Popular bat-and-ball sport.
+chart - Visual representation of data.
+advertisement - Message promoting a product or service.
+headline - Title of a news story.
+yesterday - The day before today.
+statement - Declaration or remark.
+boat - Small watercraft.
+warranty - Guarantee of a product's quality.
+flag - Symbol representing a country or group.
+soul - Spiritual or emotional essence of a person.
+void - Empty space or null value.
+interview - Formal meeting to ask questions.
+queen - Female monarch.
+festival - Celebration or public event.
+laboratory - Place for scientific experiments.
+ocean - Large body of saltwater.
+reality - State of things as they exist.
+height - Measurement from base to top.
+tape - Adhesive strip or recording medium.
+secret - Something kept hidden.
+translation - Converting words from one language to another.
+proposal - Plan or suggestion put forward.
+portal - Entrance or gateway; also a website entry point.
+jazz - Style of music with improvisation.
+frequency - Number of occurrences over time.
+cat - Small domesticated feline.
+dog - Domesticated canine animal.
+administrator - Person who manages operations.
+cycle - Series that repeats.
+color - Visual attribute like red or blue.
+majority - Greater part of a group.
+matrix - Rectangular array or environment where something develops.
+strength - Physical or mental power.
+bookmark - Marker for a page.
+battery - Source of electrical power.
+sky - Space above the earth.
+factory - Place where goods are manufactured.
+rain - Water falling from clouds.
+recipe - Instructions for cooking.
+paragraph - Section of writing.
+hat - Head covering.
+album - Collection of music or photos.
+
+
+
+
